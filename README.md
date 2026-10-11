@@ -18,5 +18,3 @@ I build backend services in Java and Spring. I like the parts of the work where 
   <a href="mailto:zharqynbekov.b@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
 
-
-
