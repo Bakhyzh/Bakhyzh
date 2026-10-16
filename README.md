@@ -17,4 +17,3 @@ I build backend services in Java and Spring. I like the parts of the work where 
   <a href="https://www.linkedin.com/in/bakhyt-zharkynbek-891663335/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:zharqynbekov.b@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
 </p>
-
