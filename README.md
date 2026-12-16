@@ -11,7 +11,7 @@ I build backend services in Java and Spring. I like the parts of the work where 
 **Build:** Maven, Gradle
 
 ## Contact
-![](https://github-readme-stats.shion.dev/api?username=Ruslando123&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+![](https://github-readme-stats.shion.dev/api?username=Bakhyzh&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
 
 <p>
   <a href="https://t.me/bakhyzh"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white"/></a>
